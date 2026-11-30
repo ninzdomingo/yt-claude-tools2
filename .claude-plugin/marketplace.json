@@ -1,0 +1,11 @@
+{
+  "name": "yt-claude-tools",
+  "owner": { "name": "Me" },
+  "plugins": [
+    {
+      "name": "youtube-studio",
+      "source": "./plugins/youtube-studio",
+      "description": "My YouTube recipes"
+    }
+  ]
+}
