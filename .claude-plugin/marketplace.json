@@ -1,10 +1,10 @@
 {
-  "name": "yt-claude-tools",
-  "owner": { "name": "Me" },
+  "name": "yt-claude-tools2",
+  "owner": { "name": "ninzdomingo" },
   "plugins": [
     {
       "name": "youtube-studio",
-      "source": "./plugins/youtube-studio",
+      "source": "./plugins/youtube-studio2",
       "description": "My YouTube recipes"
     }
   ]
